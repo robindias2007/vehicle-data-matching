@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: dea_p02_vehicle_matching
+    tables:
+      - name: src_dvla
+      - name: src_smmt
+      - name: src_thatcham

@@ -1,0 +1,9 @@
+abi_code,make,model_name,abi_description,insurance_group,cc,bhp,fuel_type,body_style,transmission,doors,start_date,end_date,kerb_weight,co2_emissions
+32120501,Volkswagen,Golf SE,VW GOLF 1.5 TSI SE 5DR,16,1498,130,Petrol,Hatchback,Manual,5,2020-01-01,2024-12-31,1295,128
+43150301,BMW,320d SE,BMW 320D SE SALOON 4DR,27,1998,190,Diesel,Saloon,Automatic,4,2019-01-01,2023-12-31,1545,112
+12080201,Skoda,Octavia SE,SKODA OCTAVIA 1.5 TSI SE 5DR,13,1498,150,Petrol,Estate,Manual,5,2020-01-01,2025-12-31,1350,121
+28110401,Audi,A3 Sport,AUDI A3 35 TFSI SPORT 3DR,19,1498,150,Petrol,Hatchback,Manual,3,2018-01-01,2024-12-31,1280,117
+20090501,Ford,Focus Zetec,FORD FOCUS 1.5 ECOBOOST ZETEC 5DR,12,1499,150,Petrol,Hatchback,Manual,5,2022-01-01,2025-12-31,1310,130
+06050301,Vauxhall,Corsa SE,VAUXHALL CORSA 1.2 SE 3DR,7,1199,75,Petrol,Hatchback,Manual,3,2021-01-01,2025-12-31,1080,119
+04030501,Ford,Fiesta Zetec,FORD FIESTA 1.0 ECOBOOST ZETEC 5DR,10,998,100,Petrol,Hatchback,Manual,5,2019-01-01,2023-12-31,1100,105
+25100501,Toyota,Corolla Design,TOYOTA COROLLA 1.8 HYBRID DESIGN 5DR,15,1798,122,Hybrid,Hatchback,Automatic,5,2022-01-01,2026-12-31,1370,101

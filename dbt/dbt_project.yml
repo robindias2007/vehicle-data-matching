@@ -1,0 +1,25 @@
+name: 'vehicle_matching'
+version: '1.0.0'
+profile: 'vehicle_matching'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  vehicle_matching:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+      +table_type: iceberg
+    marts:
+      +materialized: table
+      +table_type: iceberg
